@@ -1,0 +1,11 @@
+{
+  "adminEmail": "admin@pay.zenobazar.shop",
+  "firebaseConfig": {
+    "apiKey": "AIzaSyB8QIWpIGJUmvqJXZfvhxHTPU5oROcX_PE",
+    "authDomain": "pay-zenobazar.firebaseapp.com",
+    "projectId": "pay-zenobazar",
+    "storageBucket": "pay-zenobazar.firebasestorage.app",
+    "messagingSenderId": "54538191476",
+    "appId": "1:54538191476:web:8c0b3619de6e0e9d5f8721"
+  }
+}
